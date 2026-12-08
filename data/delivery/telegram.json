@@ -6,6 +6,12 @@
    "hash": "3847d1fb4a10305c",
    "sent_at": "2026-12-08T17:42:56+09:00",
    "edited_at": "2026-12-08T17:53:15+09:00"
+  },
+  "2026-12-09": {
+   "message_id": 3,
+   "hash": "92bd1cd8e9be5446",
+   "sent_at": "2026-12-09T08:00:01+09:00",
+   "edited_at": null
   }
  },
  "check": {
@@ -13,12 +19,12 @@
   "bot": "@hc_gangnam_daily_bot",
   "chat": "@hc_gangnam_daily",
   "title": "강남지점 Daily Newsletter",
-  "subscribers": 4,
+  "subscribers": 5,
   "error": null,
-  "at": "2026-12-08T17:53:14+09:00"
+  "at": "2026-12-09T07:20:12+09:00"
  },
  "last": {
-  "at": "2026-12-08T17:53:15+09:00",
-  "result": "2026-12-08 게시글 수정(정정 발행)"
+  "at": "2026-12-09T08:00:01+09:00",
+  "result": "2026-12-09 게시"
  }
 }
